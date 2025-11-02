@@ -1,0 +1,28 @@
+{% extends 'gestion/base.html' %}
+{% block title %}Formulario Evento{% endblock %}
+
+{% block content %}
+<div class="card shadow-sm p-4">
+  <h3 class="mb-3 text-primary">Registrar / Editar Evento</h3>
+  <form method="POST">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <div class="d-flex justify-content-end">
+      <a href="{% url 'lista_eventos' %}" class="btn btn-secondary me-2">Cancelar</a>
+      <button type="submit" class="btn btn-primary">Guardar</button>
+    </div>
+  </form>
+</div>
+{% endblock %}
+
+{% block extra_scripts %}
+<!-- Flatpickr: calendario moderno -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+<script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+<script>
+  flatpickr("input[name='fecha']", {
+    dateFormat: "Y-m-d",
+    locale: "es"
+  });
+</script>
+{% endblock %}

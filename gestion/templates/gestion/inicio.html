@@ -1,0 +1,10 @@
+{% extends 'gestion/base.html' %}
+{% block title %}Inicio ONG{% endblock %}
+{% block content %}
+<div class="text-center py-5">
+  <h1 class="fw-bold text-primary mb-4">Bienvenido a la Plataforma ONG</h1>
+  <p class="lead text-muted mb-5">Administra tus voluntarios y eventos comunitarios fácilmente.</p>
+  <a href="{% url 'lista_voluntarios' %}" class="btn btn-primary btn-lg me-2">Ver Voluntarios</a>
+  <a href="{% url 'lista_eventos' %}" class="btn btn-success btn-lg">Ver Eventos</a>
+</div>
+{% endblock %}

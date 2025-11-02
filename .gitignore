@@ -1,0 +1,49 @@
+#profe no ingnore la base datos para que este poblados los datos 
+#
+#
+#
+
+# ---- Entorno virtual ----
+venv/
+.env
+*.env
+
+# ---- Archivos de Python ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.py.class
+
+# ---- Archivos temporales del sistema ----
+.DS_Store
+Thumbs.db
+
+# ---- Archivos de logs ----
+*.log
+
+# ---- Archivos de migraciones (opcional, solo si no quieres subirlas) ----
+# gestion/migrations/
+
+
+
+
+
+
+
+# ---- Archivos de VSCode / PyCharm ----
+.vscode/
+.idea/
+
+# ---- Archivos de compilación ----
+*.egg-info/
+build/
+dist/
+
+# ---- Archivos de cache de Django ----
+staticfiles/
+media/
+
+# ---- Archivos de backup ----
+*.bak
+*.tmp
